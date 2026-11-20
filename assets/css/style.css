@@ -581,7 +581,7 @@ h2 {
 }
 @media (min-width: 900px) {
   .plate {
-    --rm-col: 144px;            /* 8 x 144 => carousel below ~1185px viewport */
+    --rm-col: 144px;            /* 6 x 144 => carousel below ~900px viewport */
     --plate-w: min(var(--plate-max), 100vw - 32px);
     grid-column: 1 / -1;
     margin-inline: min(0px, (100% - var(--plate-w)) / 2);
@@ -627,7 +627,7 @@ h2 {
 
 .rm-strip {
   display: grid;
-  grid-template-columns: repeat(8, minmax(var(--rm-col), 1fr));
+  grid-template-columns: repeat(6, minmax(var(--rm-col), 1fr));
   padding-bottom: var(--s4);
 }
 .rm-item { display: flex; scroll-snap-align: start; }
@@ -880,8 +880,8 @@ h2 {
 .abstract { margin-top: var(--s4); max-width: var(--measure); }
 .eq { color: var(--ink-3); }
 
-/* --- a key figure from each paper, set beside the text on wide screens --- */
-.entry-fig { margin: var(--s5) 0 0; max-width: 560px; }
+/* --- a key figure from each paper, set between the title block and the abstract --- */
+.entry-fig { margin: var(--s4) 0 0; max-width: var(--measure); }
 .entry-fig-img {
   display: block;
   background: #FFFFFF;              /* the figures are drawn on white, in both themes */
@@ -895,20 +895,6 @@ h2 {
   padding-top: var(--s2);
   font-family: var(--font-sans); font-size: var(--fs-xs); line-height: 1.5;
   color: var(--ink-2);
-}
-
-@media (min-width: 1080px) {
-  /* The highlights column widens so the figure can sit beside the abstract. */
-  #highlights .col { max-width: none; }
-  .entry {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(300px, 0.8fr);
-    column-gap: var(--s7);
-  }
-  .entry-fig {
-    margin-top: 0; max-width: none;
-    align-self: start; position: sticky; top: 88px;
-  }
 }
 
 /* ---------- 9. Publications -------------------------------- */
@@ -1130,8 +1116,7 @@ h2 {
     border-top: 1px solid var(--rule) !important;
   }
   .rm-panel-art { display: none !important; }   /* text only on paper */
-  .entry { display: block !important; }
-  .entry-fig { position: static; max-width: 60%; }
+  .entry-fig { max-width: 60%; }
   .entry-fig-img { border: 0; padding: 0; }
   .pub, .cvrow, .rm-panel, .cite, .entry { break-inside: avoid; }
   .authors-all[open] > span, .authors-all > span { display: block !important; }

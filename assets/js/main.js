@@ -111,7 +111,7 @@
   }
 
   /* ---- roadmap: WAI-ARIA tabs over the milestone strip ----------------- */
-  /* Without JS the strip is a list of links to #step-0..#step-7 and every
+  /* Without JS the strip is a list of links to #step-0..#step-5 and every
      panel is visible. Here it becomes a tablist with one visible panel. */
   var strip = document.getElementById('rm-strip');
   var plate = document.getElementById('roadmap-figure');

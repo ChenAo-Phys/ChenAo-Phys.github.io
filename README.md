@@ -15,7 +15,7 @@ headings, a crimson accent and a numbered margin rail.
   (education, research positions, honors) · 04 Software · 05 Publications ·
   06 Contact (visible email address with a copy button, plus the same icon row).
 * **Figure 1, the roadmap**, follows the layout of the Google Quantum AI
-  roadmap. A wide plate (up to 1200px) holds a strip of eight milestone
+  roadmap. A wide plate (up to 1200px) holds a strip of six milestone
   columns: illustration, "Milestone n", short title, a metric or citation line,
   and a dot on a timeline track with the date under it. A "Now · 2026" tick sits
   between steps 2 and 3. Below the strip, a detail panel shows the selected
