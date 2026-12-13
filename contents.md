@@ -24,5 +24,5 @@ Caltech, postdoc researcher
 
 ## Research highlights
 1. https://www.nature.com/articles/s41567-024-02566-1
-2. https://arxiv.org/abs/2610.30321v2
+2. https://arxiv.org/abs/2610.30321
 3. https://arxiv.org/abs/2611.26604

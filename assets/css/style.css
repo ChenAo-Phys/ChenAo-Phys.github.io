@@ -246,7 +246,7 @@ a.ext::after {
   white-space: nowrap;
 }
 .vol { font-weight: 600; }
-.note { font-family: var(--font-sans); font-size: var(--fs-xs); color: var(--ink-3); text-transform: none; letter-spacing: 0; }
+.note { font-family: var(--font-sans); font-size: var(--fs-xs); color: var(--ink-3); text-transform: none; letter-spacing: 0; white-space: nowrap; }
 .muted { color: var(--ink-3); }
 .nowrap { white-space: nowrap; }
 
@@ -896,6 +896,11 @@ h2 {
   font-family: var(--font-sans); font-size: var(--fs-xs); line-height: 1.5;
   color: var(--ink-2);
 }
+
+/* --- one column, but the full width beside the rail (wider than the 760px
+       reading column), so the figures read at a useful size --- */
+.section-highlights .col { max-width: none; }
+.section-highlights :is(.entry h3, .authors, .abstract, .entry-fig) { max-width: none; }
 
 /* ---------- 9. Publications -------------------------------- */
 
